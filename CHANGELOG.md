@@ -6,6 +6,15 @@ This changelog is organized by release tag, based on git commit history.
 
 > 中文版：[CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md)
 
+## 2.0.1.9 - 2026-12-04
+
+### Added
+- A circular floating menu button at the bottom-right of the history window opens the same menu as the system tray, without reserving a separate footer row.
+
+### Fixed
+- Update checks now fall back to the public release pages when the GitHub API returns HTTP 403/429, avoiding shared corporate-network rate limits without requiring a GitHub token. The fallback uses the configured proxy and selects a portable ZIP rather than an installer.
+- Updater network requests now use explicit timeouts, and interrupted metadata responses are reported as errors.
+
 ## 2.0.1.8 - 2026-11-17
 
 ### Added
