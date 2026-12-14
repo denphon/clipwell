@@ -6,6 +6,11 @@ This changelog is organized by release tag, based on git commit history.
 
 > 中文版：[CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md)
 
+## 2.0.1.10 - 2026-12-14
+
+### Changed
+- In the history list, **Ctrl+click** an HTTP or HTTPS link in plain text, HTML, or Markdown to open it in the default browser. A regular click pastes the entry; links in the separate preview window still open with a regular click.
+
 ## 2.0.1.9 - 2026-12-04
 
 ### Added
